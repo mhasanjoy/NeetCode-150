@@ -1,7 +1,7 @@
 // Time Complexity: O(n)
 // Space Complexity: O(n)
 
-class Solution {
+export class Solution {
   /**
    * @param {number[]} nums
    * @return {boolean}

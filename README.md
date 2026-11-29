@@ -2,3 +2,4 @@
 
 ### Arrays & Hashing
 * *Contains Duplicate*
+* *Valid Anagram*
