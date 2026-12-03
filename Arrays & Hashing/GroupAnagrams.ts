@@ -1,7 +1,7 @@
 // Time Complexity: O(m * n log n)
 // Space Complexity: O(m * n)
 
-class Solution {
+export class Solution {
   /**
    * @param {string[]} strs
    * @return {string[][]}

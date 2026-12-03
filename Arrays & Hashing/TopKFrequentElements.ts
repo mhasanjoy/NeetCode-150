@@ -1,7 +1,7 @@
 // Time Complexity: O(n log n)
 // Space Complexity: O(n)
 
-class Solution {
+export class Solution {
   /**
    * @param {number[]} nums
    * @param {number} k
